@@ -16,7 +16,7 @@
 <br>
 <img src="https://file.garden/auxIwIBuXoaJrTXS/bannertop.png" width="450" height="100">
 
-<p align="left">
+<p align="center">
 <img src="https://file.garden/auxIwIBuXoaJrTXS/smoke%20(1).png" width=20> ${\text{\color{#ec2417}SMOG / GUNSLINGER}}$
 <br>
 <img src="https://file.garden/auxIwIBuXoaJrTXS/smoke%20(1).png" width=20> ${\text{\color{#ec2417}HE / HIM}}$
@@ -25,7 +25,7 @@
 <br>
 <img src="https://file.garden/auxIwIBuXoaJrTXS/smoke%20(1).png" width=20> ${\text{\color{#ec2417}Low social battery, I get overwhelmed often.}}$
 <br>
-<img src="https://file.garden/auxIwIBuXoaJrTXS/smoke%20(1).png" width=20> ${\text{\color{#ec2417}Offtab most times, I'm not ignoring you!!}}$
+<img src="https://file.garden/auxIwIBuXoaJrTXS/smoke%20(1).png" width=20> ${\text{\color{#ec2417}Offtab most times!}}$
 <br>
 <img src="https://file.garden/auxIwIBuXoaJrTXS/smoke%20(1).png" width=20> ${\text{\color{#ec2417}NO flirting or advancements, I am happily taken!}}$
 <br>
