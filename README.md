@@ -1,7 +1,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=4974&pause=1000&color=EC2417&width=750&lines=For+800+years%2C+Norrisville+High+has+been+protected+by+a+Ninja;No+one+knows+that+every+four+years+a+new+warrior+is+chosen;A+freshman+to+fight+the+forces+of+evil;I+am+the+Ninja;I+am+Randy+Cunningham)](https://git.io/typing-svg)
   
-<img align="left" img src="https://file.garden/auxIwIBuXoaJrTXS/randy%20graphic%20alt.png" width=400>
-<div align="center"> 
+  <p>
+<img align="left" src="https://file.garden/auxIwIBuXoaJrTXS/randy%20graphic%20alt.png" width="320"
+  </p>   
   <table>
     <tr>
     <td>
