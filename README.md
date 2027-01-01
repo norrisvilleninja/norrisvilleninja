@@ -40,7 +40,7 @@
 
 <br clear="left">
 
-<a href="https://gunslingerfan.straw.page"> <img src="https://file.garden/auxIwIBuXoaJrTXS/frame1-ezgif.com-gif-maker.gif" width="250" align="center"> </a>
+<a href="https://gunslingerfan.straw.page"> <img src="https://file.garden/auxIwIBuXoaJrTXS/frame1-ezgif.com-reverse.gif" width="250" align="center"> </a>
 <img src="https://file.garden/auxIwIBuXoaJrTXS/chibi%20randy%20(1).png" width=140 align=center>
 <a href="https://gunslinger.atabook.org"> <img src="https://file.garden/auxIwIBuXoaJrTXS/atabook-ezgif.com-gif-maker.gif" width="250" align="center"> </a>
 </p>
