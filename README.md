@@ -14,7 +14,6 @@
 <img src="https://64.media.tumblr.com/de68c439d361bf38a0bbb39708d34ee9/d58eff32e72f0b66-f2/s250x400/ce404b8d9856c304afad756c253f4fa06569f6ba.gifv" width=200>
 <br>
 <br>
-<img src="https://file.garden/auxIwIBuXoaJrTXS/bannertop.png" width="350" height="80">
 
 <p align="left">
 <img src="https://file.garden/auxIwIBuXoaJrTXS/smoke%20(1).png" width=20> ${\text{\color{#ec2417}SMOG / GUNSLINGER}}$
@@ -33,7 +32,6 @@
 <br>
 <img src="https://file.garden/auxIwIBuXoaJrTXS/smoke%20(1).png" width=20> ${\text{\color{#ec2417}See main for slightly more info.}}$
 <br>
-<p align='center'> <img src="https://file.garden/auxIwIBuXoaJrTXS/bannerbottom.png" width="350" height="80" </p>
    </td>
     </tr>
   </table>
