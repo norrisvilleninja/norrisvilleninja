@@ -32,11 +32,8 @@
 <img src="https://file.garden/auxIwIBuXoaJrTXS/smoke%20(1).png" width=20> ${\text{\color{#ec2417}See main for slightly more info.}}$
 <br>
 <p align='center'> <img src="https://file.garden/auxIwIBuXoaJrTXS/bannerbottom.png" width="350" height="80" </p>
+<a href="https://gunslingerfan.straw.page"> <img src="https://file.garden/auxIwIBuXoaJrTXS/frame1-ezgif.com-reverse.gif" width="150"> </a>
+<a href="https://gunslinger.atabook.org"> <img src="https://file.garden/auxIwIBuXoaJrTXS/atabook-ezgif.com-gif-maker.gif" width="150"> </a>
 </td>
 </tr>
 </table>
-
-<p align="center">
-<a href="https://gunslingerfan.straw.page"> <img src="https://file.garden/auxIwIBuXoaJrTXS/frame1-ezgif.com-reverse.gif" width="250" alt="StrawPage"> </a>
-<a href="https://gunslinger.atabook.org"> <img src="https://file.garden/auxIwIBuXoaJrTXS/atabook-ezgif.com-gif-maker.gif" width="250"> </a>
-</p>
