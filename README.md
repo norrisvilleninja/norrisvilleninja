@@ -37,11 +37,6 @@
 </table>
 
 <p align="center">
-  <a href="https://gunslingerfan.straw.page">
-    <img src="https://file.garden/auxIwIBuXoaJrTXS/frame1-ezgif.com-reverse.gif" width="250" alt="StrawPage" />
-  </a>
-  <img src="https://file.garden/auxIwIBuXoaJrTXS/chibi%20randy%20(1).png" width="140" alt="Chibi Randy" />
-  <a href="https://gunslinger.atabook.org">
-    <img src="https://file.garden/auxIwIBuXoaJrTXS/atabook-ezgif.com-gif-maker.gif" width="250" alt="Guestbook" />
-  </a>
+<a href="https://gunslingerfan.straw.page"> <img src="https://file.garden/auxIwIBuXoaJrTXS/frame1-ezgif.com-reverse.gif" width="250" alt="StrawPage"> </a>
+<a href="https://gunslinger.atabook.org"> <img src="https://file.garden/auxIwIBuXoaJrTXS/atabook-ezgif.com-gif-maker.gif" width="250"> </a>
 </p>
