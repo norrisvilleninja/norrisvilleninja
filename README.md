@@ -3,13 +3,13 @@
 <table>
 <tr>
 <td align="center" width="520">
-<img src="https://file.garden/auxIwIBuXoaJrTXS/randy%20graphic%20alt.png" width="500" alt="Randy Cunningham graphic" />
+<img src="https://file.garden/auxIwIBuXoaJrTXS/randy%20graphic%20alt.png" width="500">
 </td>
 <td align="center" width="380">
 <br />
-<img src="https://komarev.com/ghpvc/?username=norrisvilleninja&color=ec2417&plastic&label=☆+SMOKEBOMBS+THROWN" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=norrisvilleninja&color=ec2417&plastic&label=☆+SMOKEBOMBS+THROWN">
 <br /><br />
-<img src="https://file.garden/auxIwIBuXoaJrTXS/bannertop.png" width="350" height="80" alt="Top banner" />
+<img src="https://file.garden/auxIwIBuXoaJrTXS/bannertop.png" width="350" height="80">
 <br />
   
 <p align="left">
